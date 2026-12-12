@@ -4,7 +4,7 @@ pipeline {
   environment {
     DOCKERHUB_CREDENTIALS = credentials('DOCKER_HUB_CREDENTIAL')
     SONAR_TOKEN           = credentials('SONAR_TOKEN')
-    SONAR_HOST_URL        = 'http://35.180.137.8:9000'
+    SONAR_HOST_URL        = 'http://18.225.184.203:9000'
     SONAR_COMPONENT_KEY   = 'com.codeDecode:RestaurentListing'
     IMAGE_NAME            = 'hritheshreddy/restaurant-listing-service'
     VERSION               = "${env.BUILD_ID}"
